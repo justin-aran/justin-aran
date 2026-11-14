@@ -9,22 +9,6 @@
   </a>
 </div>
 
-<br>
-
-<!-- IDE Interface Effect -->
-> 🔴 🟡 🟢 
-> ```javascript
-> const justin = {
->   role: "BS Information Technology Undergraduate",
->   passions: ["Web Development", "System Architecture", "Community Building"],
->   affiliations: "PUP CCIS Student Council",
->   openTo: ["Tech Collaborations", "Leadership Roles", "Creative Design"],
->   greet: function() {
->     return "Let's innovate and build something amazing together!";
->   }
-> };
-> ```
-
 ---
 
 ### 🌐 Connect with Me
