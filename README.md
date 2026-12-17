@@ -2,7 +2,7 @@
   <!-- Top Profile Image (Auto-fetches your GitHub Avatar) -->
   
 
-  # Kumusta! I'm Justin Jhon Aran 🫶
+  # Kumusta! I'm Justin Jhon Aran 🤸
 
 
 
